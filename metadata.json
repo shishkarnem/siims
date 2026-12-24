@@ -1,0 +1,6 @@
+{
+  "name": "сИИмс — Виртуальная примерочная и ИИ-стилист",
+  "description": "Оцифровка гардероба, макияжа и причесок с виртуальной примеркой и персональным ИИ-стилистом.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
